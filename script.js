@@ -51,7 +51,7 @@ const questions = [
 },
 {
   question: "Cannizzaro反応が起こるためにアルデヒドがもつ条件は何か？",
-  answer: ["α水素を持たないアルデヒド", "α水素をなし","アルファ水素なし","アルファ水素を持たない"],
+  answer: ["α水素を持たないアルデヒド", "α水素をなし","アルファ水素なし","アルファ水素を持たない","アルファ水素をもたない"],
   category: "Cannizzaro反応",
   explanation: "α水素を持つ場合はアルドール反応が起こるため，Cannizzaro反応は進行しない．",
   image: "reaction_img/Cannizzaro_Reaction.png"
@@ -172,14 +172,14 @@ const questions = [
   question: "Eschweiler-Clarkeメチル化ではなにをメチル化するか？",
   answer: "第一級，第二級アミン",
   category: "Eschweiler-Clarkeメチル化",
-  explanation: "「ほぼ形一緒じゃないですか！！」「これだから素人は！！」",
+  explanation: "まず，ホルムアルデヒドとアミンが反応．その後脱水を経てギ酸と反応．脱二酸化炭素でメチル化の完成．",
   image: "reaction_img/Eschweiler-Clarke_Methylation.png"
 },
 {
   question: "Eschweiler-Clarkeメチル化で用いる試薬を答えよ(二つ)",
   answer: ["ギ酸とホルムアルデヒド","ギ酸 ホルムアルデヒド"],
   category: "Eschweiler-Clarkeメチル化",
-  explanation: "",
+  explanation: "「ほぼ形一緒じゃないですか！！」「これだから素人は！！」",
   image: "reaction_img/Eschweiler-Clarke_Methylation.png"
 },
 {
@@ -247,7 +247,7 @@ const questions = [
 },
 {
   question: "Beckmann_Fragmentationは何と競合するか",
-  answer: "Beckmann転位",
+  answer: ["Beckmann転位","ベックマン転位","Beckmann Rearrangement"],
   category: "Beckmann_Fragmentation",
   explanation: "Beckmann転位はオキシムの転位反応．ε-カプロラクタムなどの合成に用いられている．",
   image: "reaction_img/Beckmann_Fragmentation.png"
