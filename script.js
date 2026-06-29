@@ -520,7 +520,7 @@ const questions = [
 },
 {
   question: "シクロヘキサンにおいて環に対して垂直方向は何と呼ぶか．",
-  answer: ["アキシアル","Axial"],
+  answer: ["アキシアル","アキシャル","Axial"],
   category: "",
   explanation: "環と水平方向はエカトリアル(Equatorial)．",
   image: ""
