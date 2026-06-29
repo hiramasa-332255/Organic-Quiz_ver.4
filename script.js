@@ -511,19 +511,20 @@ const questions = [
   explanation: "ヒドラジン;H2NNH2.ヒドラゾン;-C=N-NH2．この中間体を塩基条件で加水分解することでケトンが還元される．",
   image: "reaction_img/Wolff-Kishner_Reduction.png"
 },
-
-
-
 {
-  question: "",
-  answer: "",
+  question: "鏡像異性体の別称は「エナンチオマー」「ジアステレオマー」のどっち．",
+  answer: "エナンチオマー",
   category: "",
-  explanation: "",
-  image: "reaction_img/"
+  explanation: "ジアステレオマーは構造異性体ではあるが鏡像異性体ではないものを指す．",
+  image: ""
 },
-
-
-
+{
+  question: "シクロヘキサンにおいて環に対して垂直方向は何と呼ぶか．",
+  answer: ["アキシアル","Axial"],
+  category: "",
+  explanation: "環と水平方向はエカトリアル(Equatorial)．",
+  image: ""
+},
 ];
 
 let currentAnswer = "";
