@@ -253,11 +253,11 @@ const questions = [
   image: "reaction_img/Beckmann_Fragmentation.png"
 },
 {
-  question: "Beckmann_Fragmentatioは何と何を与える開裂反応か．",
+  question: "Beckmann_Fragmentationは何と何を与える開裂反応か．",
   answer: ["ニトリルとカルボカチオン","ニトリル カルボカチオン"],
   category: "Beckmann_Fragmentation",
   explanation: "α位の置換基によってカルボカチオンは様々な化合物に変化する．",
-  image: "reaction_img/Beckmann_Fragmentatio.png"
+  image: "reaction_img/Beckmann_Fragmentation.png"
 },
 {
   question: "Beckmann_Fragmentationはオキシムのα位がどのような原子,置換基であれば優先されるか．",
