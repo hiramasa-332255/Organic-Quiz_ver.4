@@ -46,7 +46,7 @@ const questions = [
   question: "Cannizzaro反応は何と何が1:1で得られるか？",
   answer: ["アルコールとカルボン酸"],
   category: "Cannizzaro反応",
-  explanation: "",
+  explanation: "えっちなかに，カニッツァーロ",
   image: "reaction_img/Cannizzaro_Reaction.png"
 },
 {
@@ -242,7 +242,7 @@ const questions = [
   question: "Erlenmeyer-Plochl合成で生成するアズラクトンは何の前駆体として利用される？",
   answer: "アミノ酸誘導体",
   category: "Erlenmeyer-Plochl合成",
-  explanation: "",
+  explanation: "このアズラクトンとかいう形を一回とるの気持ち悪すぎてわらう",
   image: "reaction_img/Erlenmeyer_Azlactone_Synthesis.png"
 },
 {
@@ -253,11 +253,11 @@ const questions = [
   image: "reaction_img/Beckmann_Fragmentation.png"
 },
 {
-  question: "Beckmann_Fragmentationは何と何を与える開裂反応か．",
+  question: "Beckmann_Fragmentatioは何と何を与える開裂反応か．",
   answer: ["ニトリルとカルボカチオン","ニトリル カルボカチオン"],
   category: "Beckmann_Fragmentation",
   explanation: "α位の置換基によってカルボカチオンは様々な化合物に変化する．",
-  image: "reaction_img/Beckmann_Fragmentation.png"
+  image: "reaction_img/Beckmann_Fragmentatio.png"
 },
 {
   question: "Beckmann_Fragmentationはオキシムのα位がどのような原子,置換基であれば優先されるか．",
@@ -352,7 +352,7 @@ const questions = [
 },
 {
   question: "Knoevenagel縮合は何を与えるか．",
-  answer: "置換オレフィン",
+  answer: ["置換オレフィン","α,β-不飽和カルボニル","アルファ,ベータ-不飽和カルボニル"],
   category: "Knoevenagel_Condensation",
   explanation: "電子吸引基としてカルボン酸を用いたら脱酸素が起きてα,β-不飽和カルボニルが合成される",
   image: "reaction_img/Knoevenagel_Condensation.png"
@@ -407,7 +407,7 @@ const questions = [
   image: "reaction_img/Mitunobu_Reaction.png"
 },
 {
-  question: "光延反応では第二級アルコールのヒドロキシ基が求核剤で置換された化合物が得られる．この時生成物の立体配置は出発物と比べて反転している反転していないか．．",
+  question: "光延反応では第二級アルコールのヒドロキシ基が求核剤で置換された化合物が得られる．この時生成物の立体配置は出発物と比べて反転している反転していないか．",
   answer: ["反転する","反転している","はい"],
   category: "Mitunobu_Reaction",
   explanation: "求核剤の攻撃方法がSN2．アルコールのエピ化",
@@ -421,7 +421,7 @@ const questions = [
   image: "reaction_img/Oxymercuration_Demercuration.png"
 },
 {
-  question: "Michaelis-Arbuzov反応で用いる試薬をハロゲン化アルキルからαハロケトンへと変えると何反応と呼ぶか．．",
+  question: "Michaelis-Arbuzov反応で用いる試薬をハロゲン化アルキルからαハロケトンへと変えると何反応と呼ぶか．",
   answer: "パーコウ反応",
   category: "Perkaw_Reaction",
   explanation: "エノールホスフェートが得られる．",
@@ -435,7 +435,14 @@ const questions = [
   image: "reaction_img/Peterson_Olefination.png"
 },
 {
-  question: "Petersonオレフィン化アルデヒド,ケトンに作用し付加する化学種は何か．",
+  question: "Petersonオレフィン化は生成される中間体を酸と塩基で処理したときの脱離様式が異なる．塩基で処理した時の脱離様式を答えよ．",
+  answer: ["シン脱離","syn脱離"],
+  category: "Peterson_Olefination",
+  explanation: "酸で処理するとanti脱離",
+  image: "reaction_img/Peterson_Olefination.png"
+},
+{
+  question: "Petersonオレフィン化でアルデヒド,ケトンに作用し付加する化学種は何か．",
   answer: ["α-シリルカルボアニオン","アルファ-シリルカルボアニオン"],
   category: "Peterson_Olefination",
   explanation: "TMS(トリメチルシラン)の結合した炭素がアニオン．",
@@ -525,6 +532,9 @@ const questions = [
   explanation: "環と水平方向はエカトリアル(Equatorial)．",
   image: ""
 },
+
+
+
 ];
 
 let currentAnswer = "";
